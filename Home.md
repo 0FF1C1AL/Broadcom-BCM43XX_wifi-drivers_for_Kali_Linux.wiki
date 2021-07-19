@@ -11,5 +11,3 @@ Here are the following commands thou shall use:
 After thy device has finished running my script:
 
 `exit`
-
-I hope my script has helped thou and thy device.
