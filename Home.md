@@ -4,7 +4,7 @@ Here are the following commands thou shall use:
 
 `git clone https://github.com/0ff1c1al/Broadcom-BCM43XX-Wifi_drivers_for_Kali_Linux.git`
 
-`cd Broadcom-BCM43XX-Wifi_drivers_for_Kali_Linux`
+`cd Broadcom-BCM43XX_wifi-drivers_for_Kali_Linux`
 
 `sudo bash wifi.sh`
 
